@@ -1,0 +1,10 @@
+
+### Add a student
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{
+  "firstName": "Rahul",
+  "lastName": "Sharma",
+  "email": "rahul@gmail.com"
+}
